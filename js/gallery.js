@@ -112,8 +112,7 @@ const onProductCardClick = event => {
     
     <img
     class= "gallery-image product-modal-img"
-    src= "${productInfo.preview}"
-    data-source="${productInfo.original}"
+    src="${productInfo.original}"
     alt="${productInfo.description}"
     />
         
